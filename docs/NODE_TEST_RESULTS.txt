@@ -1,0 +1,178 @@
+TAP version 13
+# Subtest: MV3, explicit minimum permissions, incognito disabled, no hosts
+ok 1 - MV3, explicit minimum permissions, incognito disabled, no hosts
+  ---
+  duration_ms: 2.386361
+  type: 'test'
+  ...
+# Subtest: local popup, worker and required icons exist
+ok 2 - local popup, worker and required icons exist
+  ---
+  duration_ms: 0.56075
+  type: 'test'
+  ...
+# Subtest: all icon sizes match manifest
+ok 3 - all icon sizes match manifest
+  ---
+  duration_ms: 0.503692
+  type: 'test'
+  ...
+# Subtest: translations have same keys
+ok 4 - translations have same keys
+  ---
+  duration_ms: 0.217919
+  type: 'test'
+  ...
+# Subtest: runtime has no remote script, stylesheet or network client
+ok 5 - runtime has no remote script, stylesheet or network client
+  ---
+  duration_ms: 0.927788
+  type: 'test'
+  ...
+# Subtest: manifest and package agree on 0.1.0
+ok 6 - manifest and package agree on 0.1.0
+  ---
+  duration_ms: 0.200916
+  type: 'test'
+  ...
+# Subtest: fresh install has no sample notes
+ok 7 - fresh install has no sample notes
+  ---
+  duration_ms: 32.710512
+  type: 'test'
+  ...
+# Subtest: new note edits persist across service restart
+ok 8 - new note edits persist across service restart
+  ---
+  duration_ms: 45.628074
+  type: 'test'
+  ...
+# Subtest: rapid autosave and separate fields serialize
+ok 9 - rapid autosave and separate fields serialize
+  ---
+  duration_ms: 2.190901
+  type: 'test'
+  ...
+# Subtest: checklist add, edit, complete, remove persist
+ok 10 - checklist add, edit, complete, remove persist
+  ---
+  duration_ms: 5.958255
+  type: 'test'
+  ...
+# Subtest: text and checklist cannot mix incompatible data
+ok 11 - text and checklist cannot mix incompatible data
+  ---
+  duration_ms: 25.253869
+  type: 'test'
+  ...
+# Subtest: pinning sorts pinned first
+ok 12 - pinning sorts pinned first
+  ---
+  duration_ms: 1.887852
+  type: 'test'
+  ...
+# Subtest: search matches Arabic, English and checklist text
+ok 13 - search matches Arabic, English and checklist text
+  ---
+  duration_ms: 2.05407
+  type: 'test'
+  ...
+# Subtest: plain text export includes all checklist statuses
+ok 14 - plain text export includes all checklist statuses
+  ---
+  duration_ms: 0.712606
+  type: 'test'
+  ...
+# Subtest: plain text export preserves markup literally
+ok 15 - plain text export preserves markup literally
+  ---
+  duration_ms: 1.198919
+  type: 'test'
+  ...
+# Subtest: delete removes only chosen note
+ok 16 - delete removes only chosen note
+  ---
+  duration_ms: 2.324808
+  type: 'test'
+  ...
+# Subtest: unknown IDs and unexpected patch keys rejected
+ok 17 - unknown IDs and unexpected patch keys rejected
+  ---
+  duration_ms: 0.671968
+  type: 'test'
+  ...
+# Subtest: reject overlong inputs and wrong types
+ok 18 - reject overlong inputs and wrong types
+  ---
+  duration_ms: 6.356081
+  type: 'test'
+  ...
+# Subtest: task length and limit validated
+ok 19 - task length and limit validated
+  ---
+  duration_ms: 92.533701
+  type: 'test'
+  ...
+# Subtest: backup identical skipped and conflict copied with unique ID
+ok 20 - backup identical skipped and conflict copied with unique ID
+  ---
+  duration_ms: 0.86791
+  type: 'test'
+  ...
+# Subtest: invalid backup never replaces existing notes
+ok 21 - invalid backup never replaces existing notes
+  ---
+  duration_ms: 1.425943
+  type: 'test'
+  ...
+# Subtest: write failure leaves previous content; retry works
+ok 22 - write failure leaves previous content; retry works
+  ---
+  duration_ms: 0.641299
+  type: 'test'
+  ...
+# Subtest: storage cap rejects oversized import before writing
+ok 23 - storage cap rejects oversized import before writing
+  ---
+  duration_ms: 79.786815
+  type: 'test'
+  ...
+# Subtest: reject duplicate note or task IDs
+ok 24 - reject duplicate note or task IDs
+  ---
+  duration_ms: 0.553535
+  type: 'test'
+  ...
+# Subtest: runtime only accepts own extension messages and rejects incognito
+ok 25 - runtime only accepts own extension messages and rejects incognito
+  ---
+  duration_ms: 3.806449
+  type: 'test'
+  ...
+# Subtest: runtime returns error rather than claiming success
+ok 26 - runtime returns error rather than claiming success
+  ---
+  duration_ms: 0.467659
+  type: 'test'
+  ...
+# Subtest: reads do not initialize or write storage
+ok 27 - reads do not initialize or write storage
+  ---
+  duration_ms: 5.790285
+  type: 'test'
+  ...
+# Subtest: size guard counts UTF-8 bytes
+ok 28 - size guard counts UTF-8 bytes
+  ---
+  duration_ms: 221.030266
+  type: 'test'
+  ...
+1..28
+# tests 28
+# suites 0
+# pass 28
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 936.72759

@@ -1,0 +1,26 @@
+[PASS] fresh install has no fake notes
+[PASS] English width and header fit
+[PASS] text editor opens
+[PASS] text saved as typed
+[PASS] paper color saved
+[PASS] save failure visible, previous content preserved
+[PASS] retry saves last failed value
+[PASS] return shows persisted note
+[PASS] checklist tasks persist checked state
+[PASS] copy contains checklist markers
+[PASS] TXT download decodes real note
+[PASS] two notes listed
+[PASS] pinned note sorted first
+[PASS] search includes task text
+[PASS] JSON backup contains text and checklist
+[PASS] identical backup skips duplicates
+[PASS] Arabic RTL and persisted language
+[PASS] Arabic width and header fit
+[PASS] four notes displayed
+[PASS] editor language change retains checklist
+[PASS] task removal persists
+[PASS] confirmed deletion removes one note
+[PASS] no page errors
+[PASS] fresh popup loads last acknowledged storage
+[PASS] fresh popup has no page errors
+[SUMMARY] 25 browser checks passed
